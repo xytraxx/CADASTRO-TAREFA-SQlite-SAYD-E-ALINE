@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-seri;
+    background-color: #37b58b;
+    background-image: url(sayd2.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 93vh;
+  }
+  
+  .container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: rgb(192, 63, 153);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  
+
+  h1, h3 {
+    text-align: center;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  input, button {
+    padding: 10px;
+    font-size: 16px;
+  }
+  
+  button {
+    background-color: #184bba;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+  }
+  
+  th {
+    background-color: #123c98;
+    color: white;
+  }
+  
